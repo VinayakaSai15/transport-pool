@@ -1,0 +1,93 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pool Chat Room</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="chat.css">
+</head>
+<body>
+
+<header class="chat-header">
+    <div>
+        <h2>Transport Pool Chat</h2>
+        <p id="poolCreator"></p>
+    </div>
+
+    <div class="header-buttons">
+        <button onclick="clearChat()">Clear Chat</button>
+        <button onclick="deletePool()">Delete Pool</button>
+        <button onclick="leavePool()">Leave Pool</button>
+        <button onclick="goBack()">Dashboard</button>
+    </div>
+</header>
+
+<section class="chat-container">
+
+    <div class="participants-box">
+        <h3>Participants</h3>
+        <div id="participantsList"></div>
+    </div>
+
+    <div class="messages-box" id="chatMessages"></div>
+
+    <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Type your message...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</section>
+
+<script src="chat.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pool Chat</title>
+<link rel="stylesheet" href="chat.css">
+</head>
+<body>
+
+<header class="chat-header">
+    <div>
+        <h2 id="poolRoute"></h2>
+        <p id="poolInfo"></p>
+    </div>
+
+    <div class="header-buttons">
+        <button onclick="clearChat()">Clear Chat</button>
+        <button onclick="deletePool()">Delete Pool</button>
+        <button onclick="leavePool()">Leave Pool</button>
+        <button onclick="goBack()">Dashboard</button>
+    </div>
+</header>
+
+<section class="chat-container">
+
+    <!-- PARTICIPANTS -->
+    <div class="participants-box">
+        <h3>Participants</h3>
+        <div id="participantsList"></div>
+    </div>
+
+    <!-- CHAT AREA -->
+    <div class="chat-area">
+
+        <div id="chatMessages" class="messages-box"></div>
+
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Type your message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="chat.js"></script>
+</body>
+</html>

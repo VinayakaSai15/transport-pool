@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Transport Pool Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h2>Transport Pool</h2>
+    <div>
+        <span id="userName"></span>
+        <button onclick="logout()">Logout</button>
+    </div>
+</header>
+
+<!-- CREATE POOL -->
+<section class="section">
+    <h2>Create Pool</h2>
+
+    <form id="poolForm" class="create-form">
+
+        <div>
+            <label>From</label>
+            <input type="text" id="source" required>
+        </div>
+
+        <div>
+            <label>To</label>
+            <input type="text" id="destination" required>
+        </div>
+
+        <div>
+            <label>Travel Time</label>
+            <input type="time" id="time" required>
+        </div>
+
+        <div>
+            <label>Total People</label>
+            <input type="number" id="seats" min="1" max="6" required>
+        </div>
+
+        <div>
+            <label>Number of Males</label>
+            <input type="number" id="maleCount" min="0" disabled>
+        </div>
+
+        <div>
+            <label>Number of Females</label>
+            <input type="number" id="femaleCount" min="0" disabled>
+        </div>
+
+        <div>
+            <label>Transport Type</label>
+            <select id="transport" required>
+                <option value="">Select Transport</option>
+                <option value="Book Auto Together">Book Auto Together</option>
+                <option value="Book Outside">Book Outside</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Expiry Date & Time (Optional)</label>
+            <input type="datetime-local" id="expiryTime">
+            <small>If left empty → pool expires in 48 hours</small>
+        </div>
+
+        <button type="submit">Create Pool</button>
+    </form>
+</section>
+
+<!-- FILTER -->
+<section class="section">
+    <h2>Filters</h2>
+
+    <div class="filters">
+        <input type="text" id="filterSource" placeholder="Filter by Source">
+        <input type="time" id="filterTime">
+        <select id="filterTransport">
+            <option value="">All Transport</option>
+            <option value="Book Auto Together">Book Auto Together</option>
+            <option value="Book Outside">Book Outside</option>
+        </select>
+
+        <button onclick="applyFilters()">Apply</button>
+        <button onclick="resetFilters()">Reset</button>
+    </div>
+</section>
+
+<!-- POOLS -->
+<section class="section">
+    <h2>Available Pools</h2>
+    <div id="poolContainer" class="pool-grid"></div>
+</section>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+nav
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    height: 70px;
+    background-color: #2563eb;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+body{
+    background-color: #f3f4f6;
+}
+
+#webname
+{
+    margin:0;
+    color: white;
+}
+.logo
+{
+    flex: 1;
+}
+.signup/loginbtn
+{
+    display: flex;
+    gap: 50px;
+}
+#s1
+{
+    height: 35px;
+    border-radius: 10px;
+    width:120px;
+    background-color:rgb(171, 143, 219) ;
+    color: white;
+    font-size:medium;
+    border: rgb(171, 143, 219);
+    
+}
+#l1
+{
+    height: 35px;
+    border-radius: 10px;
+    width: 120px;
+    color: black;
+    font-size:medium;
+    background-color:white;
+    border: white;
+}
+
+body {
+    margin: 0;
+    background-color: #f3f4f6;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    height: 90vh;
+}
+
+.main-image {
+    flex: 2;
+    overflow: hidden;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    /* 🔥 Fade LEFT side */
+    -webkit-mask-image: linear-gradient(to left, black 80%, transparent 100%);
+    mask-image: linear-gradient(to left, black 80%, transparent 100%);
+}
+
+.main-content {
+    flex: 1;
+    padding: 60px;
+}
+.main-content h1{
+    font-size:xxx-large;
+}
+.main-content p{
+    font-size: larger;
+}
+
+#mainsbtn
+{
+    background-color: #2563eb;
+    height: 50px;
+    border-radius: 12px;
+    width: 250px;
+    color: white;
+    font-size:medium;
+}
+#mainlbtn
+{
+    background-color: white;
+    height: 50px;
+    border-radius: 12px;
+    color: rgb(7, 0, 0);
+    width: 250px;
+    font-size: medium;
+
+
+}
+.mbtn{
+    display: flex;
+    gap: 25px;
+}
+
